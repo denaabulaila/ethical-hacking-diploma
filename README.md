@@ -18,11 +18,11 @@
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`12-whatweb`](scripts/12-whatweb.sh) | WhatWeb | تقنيات الموقع من ترويساته ووسومه | مبتدئ |
-| [`13-nmap`](scripts/13-nmap.sh) | Nmap | المنافذ والخدمات: فحص سريع أو كامل أو UDP | مبتدئ |
-| [`15-wireshark`](scripts/15-wireshark.sh) | Wireshark | افتح ملف التقاط جاهزًا وحلّله | مبتدئ |
-| [`22-john`](scripts/22-john.sh) | John the Ripper | كسر بصمتي MD5 للتدريب | مبتدئ |
-| [`30-suricata`](scripts/30-suricata.sh) | Suricata | تنبيه ينطلق عند فحص المنافذ | متوسط |
+| <a href="scripts/12-whatweb.sh"><code dir="ltr">12-whatweb</code></a> | WhatWeb | تقنيات الموقع من ترويساته ووسومه | مبتدئ |
+| <a href="scripts/13-nmap.sh"><code dir="ltr">13-nmap</code></a> | Nmap | المنافذ والخدمات: فحص سريع أو كامل أو UDP | مبتدئ |
+| <a href="scripts/15-wireshark.sh"><code dir="ltr">15-wireshark</code></a> | Wireshark | افتح ملف التقاط جاهزًا وحلّله | مبتدئ |
+| <a href="scripts/22-john.sh"><code dir="ltr">22-john</code></a> | John the Ripper | كسر بصمتي MD5 للتدريب | مبتدئ |
+| <a href="scripts/30-suricata.sh"><code dir="ltr">30-suricata</code></a> | Suricata | تنبيه ينطلق عند فحص المنافذ | متوسط |
 
 ## قبل أن تبدأ
 
@@ -84,11 +84,11 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`12-whois-dig`](scripts/12-whois-dig.sh) | whois + dig | مالك النطاق وسجلات DNS | مبتدئ |
-| [`12-whatweb`](scripts/12-whatweb.sh) | WhatWeb | تقنيات الموقع من ترويساته ووسومه | مبتدئ |
-| [`12-theharvester`](scripts/12-theharvester.sh) | theHarvester | أسماء ونطاقات فرعية من مصادر عامة | مبتدئ |
-| [`12-exiftool`](scripts/12-exiftool.sh) | ExifTool | البيانات الخفية في الصور، وكيف تزيلها | مبتدئ |
-| [`12-shodan`](scripts/12-shodan.sh) | Shodan | ما هو معروف عن عنوان عام | متوسط |
+| <a href="scripts/12-whois-dig.sh"><code dir="ltr">12-whois-dig</code></a> | whois + dig | مالك النطاق وسجلات DNS | مبتدئ |
+| <a href="scripts/12-whatweb.sh"><code dir="ltr">12-whatweb</code></a> | WhatWeb | تقنيات الموقع من ترويساته ووسومه | مبتدئ |
+| <a href="scripts/12-theharvester.sh"><code dir="ltr">12-theharvester</code></a> | theHarvester | أسماء ونطاقات فرعية من مصادر عامة | مبتدئ |
+| <a href="scripts/12-exiftool.sh"><code dir="ltr">12-exiftool</code></a> | ExifTool | البيانات الخفية في الصور، وكيف تزيلها | مبتدئ |
+| <a href="scripts/12-shodan.sh"><code dir="ltr">12-shodan</code></a> | Shodan | ما هو معروف عن عنوان عام | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh recon`
 
@@ -99,11 +99,11 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`13-fping`](scripts/13-fping.sh) | fping | الأجهزة الحية في شبكة المختبر | مبتدئ |
-| [`13-nmap`](scripts/13-nmap.sh) | Nmap | المنافذ والخدمات: فحص سريع أو كامل أو UDP | مبتدئ |
-| [`14-nse`](scripts/14-nse.sh) | Nmap NSE | سكربتات تقرأ عنوان الصفحة وترويساتها | متوسط |
-| [`14-smbclient`](scripts/14-smbclient.sh) | smbclient | المجلدات المشتركة على جهاز المختبر | متوسط |
-| [`13-searchsploit`](scripts/13-searchsploit.sh) | SearchSploit | البحث عن ثغرات إصدار معين دون اتصال | متوسط |
+| <a href="scripts/13-fping.sh"><code dir="ltr">13-fping</code></a> | fping | الأجهزة الحية في شبكة المختبر | مبتدئ |
+| <a href="scripts/13-nmap.sh"><code dir="ltr">13-nmap</code></a> | Nmap | المنافذ والخدمات: فحص سريع أو كامل أو UDP | مبتدئ |
+| <a href="scripts/14-nse.sh"><code dir="ltr">14-nse</code></a> | Nmap NSE | سكربتات تقرأ عنوان الصفحة وترويساتها | متوسط |
+| <a href="scripts/14-smbclient.sh"><code dir="ltr">14-smbclient</code></a> | smbclient | المجلدات المشتركة على جهاز المختبر | متوسط |
+| <a href="scripts/13-searchsploit.sh"><code dir="ltr">13-searchsploit</code></a> | SearchSploit | البحث عن ثغرات إصدار معين دون اتصال | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh scan`
 
@@ -114,14 +114,14 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`15-wireshark`](scripts/15-wireshark.sh) | Wireshark | افتح ملف التقاط جاهزًا وحلّله | مبتدئ |
-| [`15-tshark`](scripts/15-tshark.sh) | TShark | التحليل نفسه من الطرفية | متوسط |
-| [`15-tcpdump`](scripts/15-tcpdump.sh) | tcpdump | قراءة ملف، أو التقاط حركة جهازك المحلية | متوسط |
-| [`16-ettercap`](scripts/16-ettercap.sh) | Ettercap | استخراج بيانات من ملف التقاط دون لمس الشبكة | متوسط |
-| [`16-bettercap`](scripts/16-bettercap.sh) | Bettercap | اكتشاف أجهزة شبكة المختبر المعزولة | متقدم |
-| [`16-websploit`](scripts/16-websploit.sh) | WebSploit | وحدات الشبكة خطوة بخطوة | متقدم |
-| [`17-aircrack`](scripts/17-aircrack.sh) | Aircrack-ng | اختبار كلمة مرور Wi-Fi من ملف تدريب | متوسط |
-| [`17-monitor-mode`](scripts/17-monitor-mode.sh) | airmon-ng | وضع المراقبة لبطاقتك، والعودة منه | متقدم |
+| <a href="scripts/15-wireshark.sh"><code dir="ltr">15-wireshark</code></a> | Wireshark | افتح ملف التقاط جاهزًا وحلّله | مبتدئ |
+| <a href="scripts/15-tshark.sh"><code dir="ltr">15-tshark</code></a> | TShark | التحليل نفسه من الطرفية | متوسط |
+| <a href="scripts/15-tcpdump.sh"><code dir="ltr">15-tcpdump</code></a> | tcpdump | قراءة ملف، أو التقاط حركة جهازك المحلية | متوسط |
+| <a href="scripts/16-ettercap.sh"><code dir="ltr">16-ettercap</code></a> | Ettercap | استخراج بيانات من ملف التقاط دون لمس الشبكة | متوسط |
+| <a href="scripts/16-bettercap.sh"><code dir="ltr">16-bettercap</code></a> | Bettercap | اكتشاف أجهزة شبكة المختبر المعزولة | متقدم |
+| <a href="scripts/16-websploit.sh"><code dir="ltr">16-websploit</code></a> | WebSploit | وحدات الشبكة خطوة بخطوة | متقدم |
+| <a href="scripts/17-aircrack.sh"><code dir="ltr">17-aircrack</code></a> | Aircrack-ng | اختبار كلمة مرور Wi-Fi من ملف تدريب | متوسط |
+| <a href="scripts/17-monitor-mode.sh"><code dir="ltr">17-monitor-mode</code></a> | airmon-ng | وضع المراقبة لبطاقتك، والعودة منه | متقدم |
 
 تثبيت أدوات القسم: `bash install.sh network wifi`
 
@@ -132,14 +132,14 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`18-gobuster`](scripts/18-gobuster.sh) | Gobuster | المسارات المخفية في موقع التدريب | مبتدئ |
-| [`18-ffuf`](scripts/18-ffuf.sh) | ffuf | البحث نفسه بأداة أسرع | متوسط |
-| [`18-nikto`](scripts/18-nikto.sh) | Nikto | فحص إعدادات خادم الويب | مبتدئ |
-| [`18-burp`](scripts/18-burp.sh) | Burp Suite | اعترض طلبًا وعدّله على التطبيق الضعيف | متوسط |
-| [`19-caido`](scripts/19-caido.sh) | Caido | وسيط حديث لاعتراض الطلبات | متوسط |
-| [`18-zap`](scripts/18-zap.sh) | OWASP ZAP | فحص آلي ينتهي بتقرير HTML | متوسط |
-| [`20-sqlmap`](scripts/20-sqlmap.sh) | sqlmap | حقن SQL على صفحة ضعيفة، ثم على المصححة | متوسط |
-| [`19-juice-shop`](scripts/19-juice-shop.sh) | Juice Shop | متجر ضعيف عمدًا تتدرب عليه | متوسط |
+| <a href="scripts/18-gobuster.sh"><code dir="ltr">18-gobuster</code></a> | Gobuster | المسارات المخفية في موقع التدريب | مبتدئ |
+| <a href="scripts/18-ffuf.sh"><code dir="ltr">18-ffuf</code></a> | ffuf | البحث نفسه بأداة أسرع | متوسط |
+| <a href="scripts/18-nikto.sh"><code dir="ltr">18-nikto</code></a> | Nikto | فحص إعدادات خادم الويب | مبتدئ |
+| <a href="scripts/18-burp.sh"><code dir="ltr">18-burp</code></a> | Burp Suite | اعترض طلبًا وعدّله على التطبيق الضعيف | متوسط |
+| <a href="scripts/19-caido.sh"><code dir="ltr">19-caido</code></a> | Caido | وسيط حديث لاعتراض الطلبات | متوسط |
+| <a href="scripts/18-zap.sh"><code dir="ltr">18-zap</code></a> | OWASP ZAP | فحص آلي ينتهي بتقرير HTML | متوسط |
+| <a href="scripts/20-sqlmap.sh"><code dir="ltr">20-sqlmap</code></a> | sqlmap | حقن SQL على صفحة ضعيفة، ثم على المصححة | متوسط |
+| <a href="scripts/19-juice-shop.sh"><code dir="ltr">19-juice-shop</code></a> | Juice Shop | متجر ضعيف عمدًا تتدرب عليه | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh web`
 
@@ -150,12 +150,12 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`22-crunch`](scripts/22-crunch.sh) | Crunch | قائمة كلمات بنمط تحدده | مبتدئ |
-| [`22-cupp`](scripts/22-cupp.sh) | CUPP | كيف تُخمَّن كلمة مرور من بيانات شخصية | مبتدئ |
-| [`22-cewl`](scripts/22-cewl.sh) | CeWL | كلمات من نص الموقع نفسه | مبتدئ |
-| [`22-john`](scripts/22-john.sh) | John the Ripper | كسر بصمتي MD5 للتدريب | مبتدئ |
-| [`22-hashcat`](scripts/22-hashcat.sh) | Hashcat | القاموس ثم القناع على البصمات نفسها | متوسط |
-| [`22-hydra`](scripts/22-hydra.sh) | Hydra | التخمين على صفحة دخول محلية | متوسط |
+| <a href="scripts/22-crunch.sh"><code dir="ltr">22-crunch</code></a> | Crunch | قائمة كلمات بنمط تحدده | مبتدئ |
+| <a href="scripts/22-cupp.sh"><code dir="ltr">22-cupp</code></a> | CUPP | كيف تُخمَّن كلمة مرور من بيانات شخصية | مبتدئ |
+| <a href="scripts/22-cewl.sh"><code dir="ltr">22-cewl</code></a> | CeWL | كلمات من نص الموقع نفسه | مبتدئ |
+| <a href="scripts/22-john.sh"><code dir="ltr">22-john</code></a> | John the Ripper | كسر بصمتي MD5 للتدريب | مبتدئ |
+| <a href="scripts/22-hashcat.sh"><code dir="ltr">22-hashcat</code></a> | Hashcat | القاموس ثم القناع على البصمات نفسها | متوسط |
+| <a href="scripts/22-hydra.sh"><code dir="ltr">22-hydra</code></a> | Hydra | التخمين على صفحة دخول محلية | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh passwords`
 
@@ -166,9 +166,9 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`24-metasploit`](scripts/24-metasploit.sh) | Metasploit | وحدة فحص تقرأ إصدار الخادم دون استغلال | متوسط |
-| [`21-beef`](scripts/21-beef.sh) | BeEF | أثر XSS على متصفحك أنت | متقدم |
-| [`21-set`](scripts/21-set.sh) | SET | كيف تُنظَّم محاكاة التصيد | متقدم |
+| <a href="scripts/24-metasploit.sh"><code dir="ltr">24-metasploit</code></a> | Metasploit | وحدة فحص تقرأ إصدار الخادم دون استغلال | متوسط |
+| <a href="scripts/21-beef.sh"><code dir="ltr">21-beef</code></a> | BeEF | أثر XSS على متصفحك أنت | متقدم |
+| <a href="scripts/21-set.sh"><code dir="ltr">21-set</code></a> | SET | كيف تُنظَّم محاكاة التصيد | متقدم |
 
 تثبيت أدوات القسم: `bash install.sh exploit social`
 
@@ -179,10 +179,10 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`27-strings`](scripts/27-strings.sh) | strings | أول نظرة على عينة غير ضارة | مبتدئ |
-| [`27-yara`](scripts/27-yara.sh) | YARA | قاعدة تكشف العينة، واختبار الإنذار الكاذب | متوسط |
-| [`27-radare2`](scripts/27-radare2.sh) | radare2 | تفكيك برنامج صغير من الطرفية | متقدم |
-| [`27-ghidra`](scripts/27-ghidra.sh) | Ghidra | استخرج الرمز السري من البرنامج | متقدم |
+| <a href="scripts/27-strings.sh"><code dir="ltr">27-strings</code></a> | strings | أول نظرة على عينة غير ضارة | مبتدئ |
+| <a href="scripts/27-yara.sh"><code dir="ltr">27-yara</code></a> | YARA | قاعدة تكشف العينة، واختبار الإنذار الكاذب | متوسط |
+| <a href="scripts/27-radare2.sh"><code dir="ltr">27-radare2</code></a> | radare2 | تفكيك برنامج صغير من الطرفية | متقدم |
+| <a href="scripts/27-ghidra.sh"><code dir="ltr">27-ghidra</code></a> | Ghidra | استخرج الرمز السري من البرنامج | متقدم |
 
 تثبيت أدوات القسم: `bash install.sh reverse`
 
@@ -193,10 +193,10 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`23-openssl`](scripts/23-openssl.sh) | OpenSSL | بصمة وتشفير وتوقيع في تجربة واحدة | مبتدئ |
-| [`23-gpg`](scripts/23-gpg.sh) | GPG | تشفير ملف وتوقيعه بمفاتيح مؤقتة | متوسط |
-| [`28-tor`](scripts/28-tor.sh) | Tor | شغّل الخدمة وقارن العنوان الظاهر | متوسط |
-| [`28-proxychains`](scripts/28-proxychains.sh) | ProxyChains | مرّر برنامجًا واحدًا عبر السلسلة | متوسط |
+| <a href="scripts/23-openssl.sh"><code dir="ltr">23-openssl</code></a> | OpenSSL | بصمة وتشفير وتوقيع في تجربة واحدة | مبتدئ |
+| <a href="scripts/23-gpg.sh"><code dir="ltr">23-gpg</code></a> | GPG | تشفير ملف وتوقيعه بمفاتيح مؤقتة | متوسط |
+| <a href="scripts/28-tor.sh"><code dir="ltr">28-tor</code></a> | Tor | شغّل الخدمة وقارن العنوان الظاهر | متوسط |
+| <a href="scripts/28-proxychains.sh"><code dir="ltr">28-proxychains</code></a> | ProxyChains | مرّر برنامجًا واحدًا عبر السلسلة | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh crypto privacy`
 
@@ -207,13 +207,13 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| [`16-arp-watch`](scripts/16-arp-watch.sh) | كشف خداع ARP | عنوان واحد بعنواني MAC: اكتشفه | مبتدئ |
-| [`17-wifi-detect`](scripts/17-wifi-detect.sh) | كشف هجمات Wi-Fi | توأم شرير وإغراق في ملف تدريب | متوسط |
-| [`30-suricata`](scripts/30-suricata.sh) | Suricata | تنبيه ينطلق عند فحص المنافذ | متوسط |
-| [`04-ufw`](scripts/04-ufw.sh) | UFW | جدار ناري بقواعد أساسية آمنة | متوسط |
-| [`22-fail2ban`](scripts/22-fail2ban.sh) | fail2ban | حظر من يكرر المحاولات الفاشلة | متوسط |
-| [`25-lynis`](scripts/25-lynis.sh) | Lynis | تدقيق أمني لجهازك دون تغييره | مبتدئ |
-| [`26-persistence-check`](scripts/26-persistence-check.sh) | فحص الثبات | مهام مجدولة وخدمات ومفاتيح قد يتركها مهاجم | متوسط |
+| <a href="scripts/16-arp-watch.sh"><code dir="ltr">16-arp-watch</code></a> | كشف خداع ARP | عنوان واحد بعنواني MAC: اكتشفه | مبتدئ |
+| <a href="scripts/17-wifi-detect.sh"><code dir="ltr">17-wifi-detect</code></a> | كشف هجمات Wi-Fi | توأم شرير وإغراق في ملف تدريب | متوسط |
+| <a href="scripts/30-suricata.sh"><code dir="ltr">30-suricata</code></a> | Suricata | تنبيه ينطلق عند فحص المنافذ | متوسط |
+| <a href="scripts/04-ufw.sh"><code dir="ltr">04-ufw</code></a> | UFW | جدار ناري بقواعد أساسية آمنة | متوسط |
+| <a href="scripts/22-fail2ban.sh"><code dir="ltr">22-fail2ban</code></a> | fail2ban | حظر من يكرر المحاولات الفاشلة | متوسط |
+| <a href="scripts/25-lynis.sh"><code dir="ltr">25-lynis</code></a> | Lynis | تدقيق أمني لجهازك دون تغييره | مبتدئ |
+| <a href="scripts/26-persistence-check.sh"><code dir="ltr">26-persistence-check</code></a> | فحص الثبات | مهام مجدولة وخدمات ومفاتيح قد يتركها مهاجم | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh defence passwords network`
 
