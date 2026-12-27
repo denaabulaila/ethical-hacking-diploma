@@ -5,3 +5,5 @@ alert tcp any any -> $HOME_NET 22 (msg:"LAB SSH brute force"; flags:S; threshold
 alert http any any -> $HOME_NET any (msg:"LAB SQLi UNION SELECT"; flow:to_server,established; http.uri; content:"union"; nocase; content:"select"; nocase; distance:0; sid:1000013; rev:1;)
 alert http any any -> $HOME_NET any (msg:"LAB sqlmap user agent"; flow:to_server,established; http.user_agent; content:"sqlmap"; nocase; sid:1000014; rev:1;)
 alert tcp $HOME_NET 21 -> any any (msg:"LAB vulnerable vsftpd 2.3.4 banner"; flow:to_client,established; content:"vsFTPd 2.3.4"; sid:1000015; rev:1;)
+alert tcp any any -> $HOME_NET any (msg:"LAB possible SYN flood"; flags:S; threshold:type both, track by_dst, count 200, seconds 5; sid:1000016; rev:1;)
+alert http any any -> $HOME_NET any (msg:"LAB Tomcat manager upload"; flow:to_server,established; http.uri; content:"/manager/html/upload"; sid:1000017; rev:1;)
