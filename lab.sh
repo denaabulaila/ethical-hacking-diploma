@@ -9,7 +9,7 @@ DONE="$OUT/.done"; touch "$DONE"
 
 # title | install groups | scripts
 TOPICS=(
-  "Reconnaissance|recon|12-whois-dig 12-whatweb 12-theharvester 12-exiftool 12-shodan"
+  "Reconnaissance|recon|12-whois 12-dig 12-whatweb 12-theharvester 12-exiftool 12-shodan"
   "Scanning and enumeration|scan|13-fping 13-nmap 14-nse 14-smbclient 13-searchsploit"
   "Networks and Wi-Fi|network wifi|15-wireshark 15-tshark 15-tcpdump 16-ettercap 16-bettercap 16-websploit 17-aircrack 17-monitor-mode"
   "Web applications|web|18-gobuster 18-ffuf 18-nikto 18-burp 19-caido 18-zap 20-sqlmap 19-juice-shop"
@@ -17,7 +17,7 @@ TOPICS=(
   "Exploitation and social engineering|exploit social|24-metasploit 21-beef 21-set"
   "Malware analysis|reverse|27-strings 27-yara 27-radare2 27-ghidra"
   "Cryptography and privacy|crypto privacy|23-openssl 23-gpg 28-tor 28-proxychains"
-  "Defence and detection|defence passwords network|16-arp-watch 17-wifi-detect 30-suricata 04-ufw 22-fail2ban 25-lynis 26-persistence-check"
+  "Defence and detection|defence passwords network|16-arp-watch 17-wifi-detect 30-suricata 04-ufw 22-fail2ban 25-lynis 26-persistence-check 26-rkhunter 26-chkrootkit"
 )
 START="12-whatweb 13-nmap 15-wireshark 22-john 30-suricata"
 
@@ -40,10 +40,12 @@ show_items() {   # numbered lines for the names given
 }
 
 run_item() {
-  local s=$1 args=()
+  local s=$1 a="" args=()
   printf '\n%s%s%s  %s\n' "$W" "$s" "$N" "$(desc "$s")"
-  if ! ready "$s"; then note "Tool not installed yet. Install group: bash install.sh ${2:-all}"; return; fi
-  read -rp "Options (Enter = default training target): " -a args || true
+  if ! ready "$s"; then note "Tool not installed yet. Install this tool only? apt shows the size first."
+    read -rp "Type yes to install, or Enter to go back: " a || true
+    [ "$a" = yes ] && bash "$ROOT/scripts/$s.sh" --install; return; fi
+  read -rp "Options (Enter = default training target, --help = usage): " -a args || true
   if bash "$ROOT/scripts/$s.sh" ${args[@]+"${args[@]}"}; then
     is_done "$s" || echo "$s" >> "$DONE"
   fi

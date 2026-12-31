@@ -6,7 +6,7 @@
 
 **إعداد: أ. دينا أبو ليلى** | Author: **Dena Abu Laila**
 
-50 سكربتًا قصيرًا لأدوات Kali Linux ترافق كتاب «دبلوم الاختراق الأخلاقي: من الاستطلاع إلى اكتشاف الثغرات واستغلالها». كل سكربت يعرض الأمر قبل تنفيذه، ومعظمها يجهّز هدف التدريب على جهازك.
+53 سكربتًا قصيرًا لأدوات Kali Linux ترافق كتاب «دبلوم الاختراق الأخلاقي: من الاستطلاع إلى اكتشاف الثغرات واستغلالها». كل سكربت يعرض الأمر قبل تنفيذه، ومعظمها يجهّز هدف التدريب على جهازك. وكل أداة في ملف واحد يعمل وحده.
 
 ### [افتح دليل اختيار السكربتات](https://denaabulaila.github.io/ethical-hacking-diploma/)
 
@@ -65,6 +65,23 @@ bash scripts/13-nmap.sh 192.168.56.102 services
 
 <div dir="rtl">
 
+## تريد أداة واحدة فقط؟
+
+كل أداة في ملف واحد مستقل داخل `scripts/`. الملف يحمل معه ملفات تدريبه، ولا يحتاج إلى بقية المستودع. مثال Nmap:
+
+</div>
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/denaabulaila/ethical-hacking-diploma/main/scripts/13-nmap.sh
+bash 13-nmap.sh --install    # تثبيت هذه الأداة فقط
+bash 13-nmap.sh              # تشغيل التمرين
+bash 13-nmap.sh --help       # المساعدة
+```
+
+<div dir="rtl">
+
+غيّر `13-nmap` إلى اسم أي سكربت من القائمة، أو انسخ الأمر الجاهز من صفحة الدليل. تُحفظ النتائج في مجلد `results` بجانب الملف.
+
 إن كانت شبكة مختبرك مختلفة، فاكتب نطاقها قبل الأمر، ويجب أن تكون شبكة خاصة معزولة:
 
 </div>
@@ -80,11 +97,12 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 الرقم في أول اسم السكربت هو رقم الفصل في الكتاب. اضغط الموضوع لعرض سكربتاته.
 
 <details>
-<summary><b>الاستطلاع</b> (5): ماذا يُعرف عن الهدف قبل لمسه؟</summary>
+<summary><b>الاستطلاع</b> (6): ماذا يُعرف عن الهدف قبل لمسه؟</summary>
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
-| <a href="scripts/12-whois-dig.sh"><code dir="ltr">12-whois-dig</code></a> | whois + dig | مالك النطاق وسجلات DNS | مبتدئ |
+| <a href="scripts/12-whois.sh"><code dir="ltr">12-whois</code></a> | whois | من سجّل النطاق ومتى ينتهي تسجيله | مبتدئ |
+| <a href="scripts/12-dig.sh"><code dir="ltr">12-dig</code></a> | dig | سجلات DNS للنطاق | مبتدئ |
 | <a href="scripts/12-whatweb.sh"><code dir="ltr">12-whatweb</code></a> | WhatWeb | تقنيات الموقع من ترويساته ووسومه | مبتدئ |
 | <a href="scripts/12-theharvester.sh"><code dir="ltr">12-theharvester</code></a> | theHarvester | أسماء ونطاقات فرعية من مصادر عامة | مبتدئ |
 | <a href="scripts/12-exiftool.sh"><code dir="ltr">12-exiftool</code></a> | ExifTool | البيانات الخفية في الصور، وكيف تزيلها | مبتدئ |
@@ -203,7 +221,7 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 </details>
 
 <details>
-<summary><b>الدفاع والكشف</b> (7): اجلس في مقعد المدافع واكتشف الهجوم.</summary>
+<summary><b>الدفاع والكشف</b> (9): اجلس في مقعد المدافع واكتشف الهجوم.</summary>
 
 | السكربت | الأداة | ماذا تتعلم | المستوى |
 |---|---|---|---|
@@ -214,6 +232,8 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 | <a href="scripts/22-fail2ban.sh"><code dir="ltr">22-fail2ban</code></a> | fail2ban | حظر من يكرر المحاولات الفاشلة | متوسط |
 | <a href="scripts/25-lynis.sh"><code dir="ltr">25-lynis</code></a> | Lynis | تدقيق أمني لجهازك دون تغييره | مبتدئ |
 | <a href="scripts/26-persistence-check.sh"><code dir="ltr">26-persistence-check</code></a> | فحص الثبات | مهام مجدولة وخدمات ومفاتيح قد يتركها مهاجم | متوسط |
+| <a href="scripts/26-rkhunter.sh"><code dir="ltr">26-rkhunter</code></a> | rkhunter | البحث عن آثار Rootkit معروفة | متوسط |
+| <a href="scripts/26-chkrootkit.sh"><code dir="ltr">26-chkrootkit</code></a> | chkrootkit | فحص ثانٍ لآثار Rootkit | متوسط |
 
 تثبيت أدوات القسم: `bash install.sh defence passwords network`
 
@@ -226,9 +246,9 @@ LAB_NET=10.0.5.0/24 bash scripts/13-nmap.sh 10.0.5.20
 | `docs/` | صفحة دليل اختيار السكربتات |
 | `lab.sh` | قائمة التشغيل |
 | `install.sh` | تثبيت الأدوات |
-| `scripts/` | سكربت لكل أداة |
+| `scripts/` | ملف مستقل لكل أداة |
 | `labs/` | مواقع التدريب المحلية وملفات PCAP والعينات غير الضارة |
-| `lib/` | دوال مشتركة، منها التحقق من الهدف |
+| `lib/` | دوال القائمة والتثبيت |
 | `results/` | نتائجك، ويُنشأ عند التشغيل ولا يُرفع إلى GitHub |
 
 ## ملاحظات
