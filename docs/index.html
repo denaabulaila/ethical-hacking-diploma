@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>دليل سكربتات الاختراق الأخلاقي</title>
 <meta name="author" content="Dena Abu Laila">
-<meta name="description" content="اختر سكربت التدريب المناسب من 50 سكربتًا لأدوات Kali Linux، ترافق كتاب دبلوم الاختراق الأخلاقي للأستاذة دينا أبو ليلى.">
+<meta name="description" content="اختر سكربت التدريب المناسب من 53 سكربتًا لأدوات Kali Linux، ترافق كتاب دبلوم الاختراق الأخلاقي للأستاذة دينا أبو ليلى.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,6 +65,7 @@ article p{margin:0}
 .cmd code{flex:1;padding:11px 12px;font-size:14px;overflow-x:auto;white-space:nowrap;color:#d9ecff}
 .cmd button{border:0;background:var(--panel2);border-radius:0 10px 10px 0;min-width:66px;min-height:44px;font-size:14px;font-weight:600}
 .cmd button.ok{background:var(--ok);color:#03240f}
+.one{border:2px solid #2b4778;background:none;border-radius:10px;min-height:44px;font-size:15px;font-weight:600}.one.ok{background:var(--ok);color:#03240f}
 details summary{cursor:pointer;color:var(--cyan);min-height:32px;font-size:15px}
 details p{padding-block:4px;font-size:15px;color:#d3e1f5}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px}
@@ -85,7 +86,7 @@ footer p{margin:0 0 10px;max-width:72ch}
 <header class="band"><div class="in">
  <div>
   <h1>اختر أداتك، وابدأ التطبيق</h1>
-  <p>50 سكربتًا تدريبيًا لأدوات Kali Linux ترافق كتاب «دبلوم الاختراق الأخلاقي». ابحث أو اختر الموضوع، ثم انسخ الأمر وشغّله في مختبرك.<br><span class="by">إعداد: أ. دينا أبو ليلى</span></p>
+  <p>53 سكربتًا تدريبيًا لأدوات Kali Linux ترافق كتاب «دبلوم الاختراق الأخلاقي». كل أداة في ملف واحد يعمل وحده: ابحث أو اختر الموضوع، ثم انسخ الأمر وشغّله في مختبرك.<br><span class="by">إعداد: أ. دينا أبو ليلى</span></p>
   <div class="start"><pre id="clone">git clone https://github.com/denaabulaila/ethical-hacking-diploma.git
 cd ethical-hacking-diploma
 bash lab.sh</pre><button class="btn" id="copyclone" type="button">نسخ</button></div>
@@ -133,7 +134,8 @@ const G=[
 ['def','الدفاع والكشف','اجلس في مقعد المدافع واكتشف الهجوم.','defence passwords network']];
 // id, group, tool, what it does, level, needs, example options, question
 const S=[
-['12-whois-dig','recon','whois + dig','مالك النطاق وسجلات DNS',1,'إنترنت','example.com','ما الذي تقوله سجلات SPF وDMARC عن حماية البريد؟'],
+['12-whois','recon','whois','من سجّل النطاق ومتى ينتهي تسجيله',1,'إنترنت','example.com','لماذا تُخفى بيانات المالك في نطاقات كثيرة؟'],
+['12-dig','recon','dig','سجلات DNS للنطاق',1,'إنترنت','example.com','ما الذي تقوله سجلات SPF وDMARC عن حماية البريد؟'],
 ['12-whatweb','recon','WhatWeb','تقنيات الموقع من ترويساته ووسومه',1,'','','أي ترويسة كشفت كل تقنية؟'],
 ['12-theharvester','recon','theHarvester','أسماء ونطاقات فرعية من مصادر عامة',1,'إنترنت','example.com duckduckgo','لماذا تعد النتيجة الفارغة نتيجة صحيحة أيضًا؟'],
 ['12-exiftool','recon','ExifTool','البيانات الخفية في الصور، وكيف تزيلها',1,'','photo.jpg','ما الذي قد تكشفه صورة التقطتها في مكان عملك؟'],
@@ -182,7 +184,9 @@ const S=[
 ['04-ufw','def','UFW','جدار ناري بقواعد أساسية آمنة',2,'sudo','--apply','لماذا نسمح بـ SSH قبل التفعيل؟'],
 ['22-fail2ban','def','fail2ban','حظر من يكرر المحاولات الفاشلة',2,'sudo','--apply','ما القيمة المناسبة لعدد المحاولات؟'],
 ['25-lynis','def','Lynis','تدقيق أمني لجهازك دون تغييره',1,'sudo','','ما أهم ثلاث توصيات لجهازك؟'],
-['26-persistence-check','def','فحص الثبات','مهام مجدولة وخدمات ومفاتيح قد يتركها مهاجم',2,'sudo','','هل تعرف سبب كل خدمة في القائمة؟']];
+['26-persistence-check','def','فحص الثبات','مهام مجدولة وخدمات ومفاتيح قد يتركها مهاجم',2,'sudo','','هل تعرف سبب كل خدمة في القائمة؟'],
+['26-rkhunter','def','rkhunter','البحث عن آثار Rootkit معروفة',2,'sudo','','أي تحذير له تفسير بريء على جهازك؟'],
+['26-chkrootkit','def','chkrootkit','فحص ثانٍ لآثار Rootkit',2,'sudo','','ما النتيجة التي اتفق عليها مع rkhunter؟']];
 const L=['','مبتدئ','متوسط','متقدم'],FIRST=['12-whatweb','13-nmap','15-wireshark','22-john','30-suricata'];
 const $=i=>document.getElementById(i),KEY='ehd-done';
 let done=new Set();try{done=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
@@ -201,10 +205,12 @@ function card(s){
  const c=el('div','cmd'),cm='bash lab.sh '+s[0];const b=el('button','','نسخ');b.type='button';b.setAttribute('aria-label','نسخ أمر '+s[2]);b.onclick=()=>copy(cm,b);c.append(el('code','',cm),b);
  const d=el('details');d.append(el('summary','','سؤال التجربة وخيارات أخرى'));d.append(el('p','',s[7]));
  if(s[6]){const p=el('p','','مثال بخيارات: ');p.append(el('code','',cm+' '+s[6]));d.append(p)}
+ {const p=el('p','','لتثبيت هذه الأداة فقط: ');p.append(el('code','',cm+' --install'));d.append(p)}
  const r=el('div','row'),lb=el('label'),i=el('input');i.type='checkbox';i.id='d-'+s[0];i.checked=done.has(s[0]);
  i.onchange=()=>{i.checked?done.add(s[0]):done.delete(s[0]);try{localStorage.setItem(KEY,JSON.stringify([...done]))}catch(e){}a.classList.toggle('done',i.checked);first();status();if(f.todo)draw()};
  lb.append(i,'نفّذته');const k=el('a','','شيفرة السكربت');k.href='https://github.com/denaabulaila/ethical-hacking-diploma/blob/main/scripts/'+s[0]+'.sh';r.append(lb,k);
- a.append(t,el('p','',s[3]),tg,c,d,r);return a}
+ const RAW='curl -fsSLO https://raw.githubusercontent.com/denaabulaila/ethical-hacking-diploma/main/scripts/'+s[0]+'.sh && bash '+s[0]+'.sh',one=el('button','one','نسخ أمر تنزيل هذه الأداة وحدها');one.type='button';one.onclick=()=>copy(RAW,one);
+ a.append(t,el('p','',s[3]),tg,c,one,d,r);return a}
 let shown=[];
 function status(){$('st').textContent=`يظهر ${shown.length} من ${S.length} سكربتًا. نفّذت حتى الآن: ${done.size}.`}
 function draw(){
